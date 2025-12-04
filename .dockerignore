@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+.venv/
+
+# Environment files
+.env
+.env.*
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+*.pyc
+__pycache__/
+
+# Kubernetes manifests (not needed in image)
+k8s/
+
+# Documentation
+*.md
+LICENSE
+
+# Misc
+.DS_Store
+Thumbs.db
